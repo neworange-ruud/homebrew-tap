@@ -1,25 +1,25 @@
 class Flightdeck < Formula
   desc "A cross-platform terminal UI for orchestrating multiple local AI coding agents in isolated Git worktrees."
   homepage "https://github.com/neworange-ruud/flightdeck"
-  version "2.7.0"
+  version "2.8.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/neworange-ruud/flightdeck/releases/download/v2.7.0/flightdeck-aarch64-apple-darwin.tar.xz"
-      sha256 "166ca34fb98f23d9d1395f44daf51cf701478477d18aaaccbf91ef20d7a9b7e1"
+      url "https://github.com/neworange-ruud/flightdeck/releases/download/v2.8.0/flightdeck-aarch64-apple-darwin.tar.xz"
+      sha256 "750300aa3133128c4445847be2fa15754ad486070634f7e6244419b05a121685"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/neworange-ruud/flightdeck/releases/download/v2.7.0/flightdeck-x86_64-apple-darwin.tar.xz"
-      sha256 "2cee85287a58457ed2f80bc88749b06227a5c8fa8e2b44e1b873edc63195d2b4"
+      url "https://github.com/neworange-ruud/flightdeck/releases/download/v2.8.0/flightdeck-x86_64-apple-darwin.tar.xz"
+      sha256 "a7c3badae75cb8444c3a7fd86964fcd1db7b9959c517ed22402dd9d23249a083"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/neworange-ruud/flightdeck/releases/download/v2.7.0/flightdeck-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "1269f89bd7fbb1ca9bb50cfe444c6827ef9cd5456c576ccd19d74820bb632f10"
+      url "https://github.com/neworange-ruud/flightdeck/releases/download/v2.8.0/flightdeck-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "0c68748e100e46988bd40f2fe041e15b3d178d5f7592a04984bca1bc4b508685"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/neworange-ruud/flightdeck/releases/download/v2.7.0/flightdeck-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "ee0c5e5b7818addf45d8c7fa52c510e1b37f1b4dc642670e0b46a35a346e2b9d"
+      url "https://github.com/neworange-ruud/flightdeck/releases/download/v2.8.0/flightdeck-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "81a8821018f29f14517132bf92aef1bd1c95cffebd3a6f49e23c4c49aaee112e"
     end
   end
   license "MIT"
